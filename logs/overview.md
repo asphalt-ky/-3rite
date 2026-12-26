@@ -67,3 +67,30 @@
 ```
 
 ![images not found](./images/projection-02.jpg)
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## #4 The border in front of entrance
+```json
+{
+  "title": {
+    "en": "The border in front of entrance",
+    "ja": "玄関前の境界"
+  },
+  "date": "2026-10-04",
+  "size": "803x606",
+  "serial": 4,
+  "note": [
+    "The boundary, seen up close",
+    "But I don't see it"
+    ]
+}
+```
+
+![images not found](./images/border.jpg)
